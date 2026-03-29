@@ -1,0 +1,8 @@
+* Do not share OTP or passwords
+* Verify website URLs
+* Use strong passwords
+* Enable two-factor authentication
+* Avoid public Wi-Fi for payments
+* Check sender email carefully
+* Use trusted apps for UPI
+* Report fraud at cybercrime.gov.in or call 1930

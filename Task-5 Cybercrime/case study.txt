@@ -1,0 +1,5 @@
+Phishing is a cybercrime where attackers trick users into sharing personal information through fake emails or websites.
+
+For example, a student receives an email pretending to be from a bank asking to update account details. The link leads to a fake website. The student enters login details, which are stolen.
+
+Phishing mainly targets students and working professionals. It can lead to financial loss and identity theft.
